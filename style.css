@@ -129,6 +129,10 @@ section.video{margin-top:30px;text-align:left}
 
 .archives{margin-top:36px;background:var(--paper);border:2px dashed var(--ink);border-radius:18px;padding:14px 16px}
 .archives summary{font-weight:900;font-size:17px;cursor:pointer;display:flex;align-items:center;gap:10px}
+.archives summary{list-style:none;min-height:34px}
+.archives summary::-webkit-details-marker{display:none}
+.archives summary::after{content:"";margin-left:auto;flex:none;width:9px;height:9px;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s}
+.archives[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
 .archives summary .n{background:var(--ink);color:#fff;font-size:13px;border-radius:999px;padding:2px 9px}
 .archives > p{margin-top:10px;font-size:14px;color:var(--grey)}
 .archives h3{margin-top:16px;font-size:14px;font-weight:900;text-transform:uppercase;letter-spacing:.02em}
