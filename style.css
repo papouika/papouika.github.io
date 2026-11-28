@@ -127,7 +127,7 @@ section.video{margin-top:30px;text-align:left}
 
 .methode h2,.bloc h2{font-size:clamp(16px,4.6vw,20px)}
 
-.archives{margin-top:36px;background:var(--paper);border:2px dashed var(--ink);border-radius:18px;padding:14px 16px}
+.archives{margin-top:36px;background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}
 .archives summary{font-weight:900;font-size:17px;cursor:pointer;display:flex;align-items:center;gap:10px}
 .archives summary{list-style:none;min-height:34px}
 .archives summary::-webkit-details-marker{display:none}
@@ -148,3 +148,11 @@ section.video{margin-top:30px;text-align:left}
 /* le filtre des catégories cache les cartes avec l'attribut hidden : il doit toujours l'emporter (bug du 28/11 : « quand tu cliques il se passe rien ») */
 [hidden]{display:none!important}
 .video,.card{scroll-margin-top:72px}
+
+.card .note{margin-top:10px;font-size:14px;line-height:1.4;font-weight:600;color:var(--ink)}
+.price b.txt{display:block;font-size:22px;line-height:1.15;white-space:normal}
+.card .shop{overflow-wrap:anywhere}
+/* bloc « Bons plans terminés » : la règle générale des <details> (trait pointillé de la FAQ, pas de bordure en haut) l'écrasait : bug d'affichage du 28/11 */
+details.archives,details.archives:first-of-type{border:2px solid var(--ink);border-radius:18px;padding:14px 16px}
+/* prix : si l'ancien prix ne tient pas à côté, il passe à la ligne au lieu de déborder de la carte */
+.price{flex-wrap:wrap;row-gap:0}
