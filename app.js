@@ -28,5 +28,12 @@
     document.querySelectorAll("section.video").forEach(function (s) {
       s.hidden = !Array.prototype.some.call(s.querySelectorAll(".card"), function (el) { return !el.hidden; });
     });
+    // mobile : la catégorie choisie se centre dans le menu (plus de bouton coupé) et la liste remonte sous le menu
+    nav.scrollLeft = b.offsetLeft - (nav.clientWidth - b.offsetWidth) / 2;
+    var first = document.querySelector("section.video:not([hidden])");
+    if (first) {
+      var y = first.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 8;
+      if (window.scrollY > y) window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+    }
   });
 })();

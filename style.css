@@ -28,10 +28,11 @@ h1 span{color:var(--blue)}
 .tt.off{background:#8a8a94;pointer-events:none}
 
 /* Catégories (dès 2 catégories) */
-nav.cats{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:12px 2px;margin-top:18px;background:var(--bg);scrollbar-width:none}
+nav.cats{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;padding:10px 8px;margin:18px -8px 0;background:var(--bg);scrollbar-width:none}
 nav.cats::-webkit-scrollbar{display:none}
 nav.cats[hidden]{display:none}
-nav.cats button{flex:none;font:800 15px Inter,sans-serif;border:2px dashed var(--ink);background:transparent;color:var(--ink);padding:8px 14px;border-radius:12px;cursor:pointer}
+nav.cats button{flex:none;min-height:44px;font:800 15px Inter,sans-serif;border:2px dashed var(--ink);background:transparent;color:var(--ink);padding:8px 16px;border-radius:12px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+nav.cats button:focus-visible{outline-offset:1px}
 nav.cats button[aria-pressed=true]{background:var(--blue);border:2px solid var(--blue);color:#fff}
 
 /* Bloc vidéo */
@@ -139,3 +140,7 @@ section.video{margin-top:30px;text-align:left}
 .barre{flex-wrap:nowrap}
 .tt.rond{width:46px;height:46px;padding:0;justify-content:center;flex:none}
 .tt.rond svg{width:20px;height:20px}
+
+/* le filtre des catégories cache les cartes avec l'attribut hidden : il doit toujours l'emporter (bug du 28/11 : « quand tu cliques il se passe rien ») */
+[hidden]{display:none!important}
+.video,.card{scroll-margin-top:72px}
