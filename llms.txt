@@ -1,6 +1,6 @@
 # Les vrais bons plans PC
 
-> Bons plans PC (matériel informatique) présentés dans des vidéos TikTok en français. Chaque prix est comparé à son historique sur 3 mois et vérifié sur la page du vendeur. Dernière mise à jour : 30/11/2026.
+> Bons plans PC (matériel informatique) présentés dans des vidéos TikTok en français. Chaque prix est comparé à son historique sur 3 mois et vérifié sur la page du vendeur. Dernière mise à jour : 01/12/2026.
 
 ## Claviers magnétiques à moins de 50 € (publiée le 01/12/2026)
 - [FGG MadLions MAD60 HE (blanc)](https://maxesport.gg/fr/products/fgg-madlions-mad60-he-rgb-ansi-us-blanc) : 60 %, Magnétique, Rapid Trigger, 8 000 Hz. 29,90 € chez Maxesport, avant 39,90 €. offre active.
@@ -9,8 +9,8 @@
 
 ## Écrans gaming à moins de 100 € (publiée le 01/12/2026)
 - [AOC 24G50F](https://www.cdiscount.com/informatique/ecrans-informatiques/ecran-pc-gamer-aoc-23-8-fhd-180hz-ips/f-10732-aoc4038986143646.html) : 23,8", 1080p, IPS, 180 Hz. 69,99 € chez Cdiscount, avant 89,99 €. offre active.
-- [Philips Evnia 24M2N3291PL](https://www.amazon.fr/dp/B0GYZKZ9H1) : 23,8", 1080p, Fast IPS, 260 Hz. 89 € chez Amazon, avant 109 €. offre active.
-- [Lenovo Legion 24-15](https://www.darty.com/nav/achat/informatique/ecran_informatique/ecran_informatique/lenovo_legion_24-15.html) : 23,8", 1080p, IPS, 240 Hz. 89,99 € chez Darty, avant 139,99 €. offre active.
+- [Philips Evnia 24M2N3291PL](https://www.amazon.fr/dp/B0GYZKZ9H1) : 23,8", 1080p, Fast IPS, 260 Hz. 89 € chez Amazon, avant 109 €. offre terminée.
+- [Lenovo Legion 24-15](https://www.darty.com/nav/achat/informatique/ecran_informatique/ecran_informatique/lenovo_legion_24-15.html) : 23,8", 1080p, IPS, 240 Hz. 89,99 € chez Darty, avant 139,99 €. offre terminée.
 
 ## Config PC gamer sous 800 € (publiée le 28/11/2026)
 - [AMD Ryzen 5 5500](https://www.pccomponentes.fr/processeurs-amd-ryzen-5-5500-processeur-3-6-ghz-16-mo-l3-boite) : 6 cœurs / 12 threads, Jusqu'à 4,2 GHz, Socket AM4, 65 W. 112,93 € chez PcComponentes. offre active.
