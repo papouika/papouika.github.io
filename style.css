@@ -74,9 +74,13 @@ section.video{margin-top:26px}
 .card .top{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:start}
 .pic{width:112px;height:112px;padding:8px;border-radius:14px;background:#eef1f6;display:grid;place-items:center;overflow:hidden}
 .pic img{width:100%;height:100%;min-height:0;object-fit:contain}
+.pic{position:relative}
+.badge{position:absolute;left:6px;top:6px;padding:4px 8px;border-radius:7px;background:#0b1020;color:#fff;font-size:11.5px;font-weight:600;line-height:1.2}
 .info{min-width:0}
 .card h3{margin-top:2px;font-size:20px;font-weight:500;line-height:1.2;color:#fff;overflow-wrap:anywhere}
-.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;margin-top:14px}
+/* le prix est toujours calé en bas, au niveau du bas de la photo */
+.card .info{display:flex;flex-direction:column;align-self:stretch}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;margin-top:auto;padding-top:14px}
 .price b{font-size:32px;font-weight:400;line-height:1;letter-spacing:-.02em;color:#fff;white-space:nowrap}
 .price b.txt{font-size:24px;line-height:1.15;white-space:normal}
 .price s{font-size:16px;color:var(--txt3)}
@@ -175,6 +179,7 @@ footer .soc{gap:22px;margin-top:18px}footer .soc a{width:46px;height:46px}footer
   .card{margin-top:0;padding:16px}
   .card .top{grid-template-columns:150px 1fr;gap:20px}
   .pic{width:150px;height:150px;border-radius:16px}
+  .badge{left:8px;top:8px;padding:5px 10px;font-size:13px}
   .card h3{font-size:24px}
   .price b{font-size:40px}.price s{font-size:19px}.save{font-size:15px}
   .chips{gap:7px;margin-top:16px}.chips li{padding:7px 11px;border-radius:8px;font-size:15px}
