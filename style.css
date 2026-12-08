@@ -149,6 +149,16 @@ footer .soc{gap:22px;margin-top:18px}footer .soc a{width:46px;height:46px}footer
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
+/* ===== Téléphone : de l'air à l'arrivée ===== */
+@media (max-width:999px){
+  header.hero{padding:68px 4px 12px}
+  .hero-sub{margin-top:26px}
+  .soc{margin-top:30px}
+  .hero .maj{margin-top:28px}
+  section.video{margin-top:48px}
+  .vhead{margin-bottom:20px}
+}
+
 /* ===== PC (1000 px et plus) ===== */
 @media (min-width:1000px){
   :root{--titre-section:36px;--titre-video:34px}

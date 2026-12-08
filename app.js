@@ -2,6 +2,8 @@
 // et on les montre dans « Bons plans terminés » dès leur date de fin.
 (function () {
   "use strict";
+  // on arrive toujours en haut de la page, même après un rechargement
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   var today = new Date().toISOString().slice(0, 10);
   var moved = 0;
   document.querySelectorAll(".card[data-fin]").forEach(function (c) {
@@ -31,7 +33,9 @@
     // mobile : la catégorie choisie se centre dans le menu (plus de bouton coupé) et la liste remonte sous le menu
     nav.scrollLeft = b.offsetLeft - (nav.clientWidth - b.offsetWidth) / 2;
     var first = document.querySelector("section.video:not([hidden])");
-    if (first) {
+    // « Tout » ramène tout en haut ; une catégorie montre sa première offre
+    if (c === "*") { window.scrollTo({ top: 0, behavior: "smooth" }); }
+    else if (first) {
       var y = first.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 8;
       if (window.scrollY > y) window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
     }
