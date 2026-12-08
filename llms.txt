@@ -1,6 +1,20 @@
 # Les vrais bons plans PC
 
-> Bons plans PC (matériel informatique) présentés dans des vidéos TikTok en français. Chaque prix est comparé à son historique sur 3 mois et vérifié sur la page du vendeur. Dernière mise à jour : 05/12/2026.
+> Bons plans PC (matériel informatique) présentés dans des vidéos TikTok en français. Chaque prix est comparé à son historique sur 3 mois et vérifié sur la page du vendeur. Dernière mise à jour : 08/12/2026.
+
+## Setup gaming complet à moins de 800 € (publiée le 08/12/2026)
+- [AMD Radeon RX 6600 8 Go (d'occasion)](https://www.leboncoin.fr/recherche?text=rx%206600&price=100-200&search_in=subject) : D'occasion, 8 Go GDDR6, 1 792 cœurs, 132 W. environ 180 € chez Leboncoin. offre active.
+- [AMD Ryzen 5 5500 (d'occasion)](https://www.leboncoin.fr/recherche?text=ryzen%205%205500&price=40-75&search_in=subject) : 6 cœurs / 12 threads, Jusqu'à 4,2 GHz, Socket AM4, 65 W. environ 70 € chez Leboncoin. offre active.
+- [16 Go DDR4 3200 (d'occasion)](https://www.leboncoin.fr/recherche?text=ddr4%2016go%202x8%203200&price=30-150&search_in=subject) : D'occasion, 2 x 8 Go, DDR4 3200 MHz, Format PC fixe. environ 80 à 90 € chez Leboncoin. offre active.
+- [Gigabyte A520M K V2](https://ledenicheur.fr/product.php?p=12070456) : Micro-ATX, Socket AM4, DDR4, M.2 NVMe. 55,90 € chez Amazon (via leDénicheur). offre active.
+- [Lexar NM620 512 Go](https://ledenicheur.fr/product.php?p=7255973) : 512 Go, M.2 NVMe, PCIe Gen3 x4, Format 2280. 75,99 € chez Amazon (via leDénicheur). offre active.
+- [Seasonic Core BC-650](https://ledenicheur.fr/product.php?p=15962678) : 650 W, 80 PLUS Bronze, ATX 3.1, Garantie 5 ans. 48,99 € chez Cybertek (via leDénicheur). offre active.
+- [MSI MAG Forge M100R (blanc)](https://www.pccomponentes.fr/boitiers-pc-msi-mag-forge-m100r-moyen-tour-matx-verre-trempe-usb-3-2-argb-blanc) : Micro-ATX, 4 ventilateurs ARGB, Verre trempé, Carte 300 mm max. 53,99 € chez PcComponentes. offre active.
+- [Thermalright Assassin X120 R SE ARGB](https://ledenicheur.fr/product.php?p=12498255) : Ventirad, 120 mm, ARGB, Socket AM4. 18,26 € chez Amazon (via leDénicheur). offre active.
+- [AOC 24G50F](https://ledenicheur.fr/product.php?p=16727642) : 23,8", 1080p, IPS, 180 Hz. 79,90 € chez Cybertek (via leDénicheur). offre active.
+- [FGG MAD 60 V2 HE (blanc)](https://maxesport.gg/fr/products/fgg-mad-60-v2-he-ansi-us-blanc) : 60 %, Magnétique, Rapid Trigger, 8 000 Hz. 44,90 € chez Maxesport. offre active.
+- [ATK A9 3.0 (blanc)](https://maxesport.gg/fr/products/atk-a9-3-0-wireless-blanc) : 54 g, Hyper Core 26K, Switchs Huano, 3 modes. 29,90 € chez Maxesport. offre active.
+- [Razer BlackShark V2 X](https://ledenicheur.fr/product.php?p=5492760) : Filaire jack 3,5 mm, Haut-parleurs 50 mm, Son 7.1, Micro intégré. 35,90 € chez Cdiscount (via leDénicheur). offre active.
 
 ## Souris gaming à moins de 35 € (publiée le 05/12/2026)
 - [ATK A9 3.0 (blanc)](https://maxesport.gg/fr/products/atk-a9-3-0-wireless-blanc) : 54 g, Hyper Core 26K, Switchs Huano, 3 modes. 29,90 € chez Maxesport. offre active.
@@ -8,7 +22,7 @@
 - [VXE R1 SE+ (blanc)](https://maxesport.gg/fr/products/vxe-r1-se-plus-wireless-blanc) : 51 g, Hyper Core 26K, Switchs Huano, 3 modes. 34,90 € chez Maxesport. offre active.
 
 ## Claviers magnétiques à moins de 50 € (publiée le 01/12/2026)
-- [FGG MadLions MAD60 HE (blanc)](https://maxesport.gg/fr/products/fgg-madlions-mad60-he-rgb-ansi-us-blanc) : 60 %, Magnétique, Rapid Trigger, 8 000 Hz. 39,90 € chez Maxesport. offre active.
+- [FGG MadLions MAD60 HE (blanc)](https://maxesport.gg/fr/products/fgg-madlions-mad60-he-rgb-ansi-us-blanc) : 60 %, Magnétique, Rapid Trigger, 8 000 Hz. 39,90 € chez Maxesport. offre terminée.
 - [MCHOSE Ace 68](https://maxesport.gg/fr/products/mchose-ace-68-magnetic-ansi-us-blanc-ice-blue) : 65 %, Magnétique, Rapid Trigger, Switchs Ice Blue. 59,90 € chez Maxesport. offre terminée.
 - [MonsGeek FUN60 Pro HE](https://maxesport.gg/fr/products/monsgeek-fun60-pro-he-wireless-ansi-us-noir) : 60 %, Magnétique, Rapid Trigger, Sans fil. 59,90 € chez Maxesport. offre terminée.
 
