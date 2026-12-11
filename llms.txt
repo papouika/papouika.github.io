@@ -1,6 +1,11 @@
 # Les vrais bons plans PC
 
-> Bons plans PC (matériel informatique) présentés dans des vidéos TikTok en français. Chaque prix est comparé à son historique sur 3 mois et vérifié sur la page du vendeur. Dernière mise à jour : 08/12/2026.
+> Bons plans PC (matériel informatique) présentés dans des vidéos TikTok en français. Chaque prix est comparé à son historique sur 3 mois et vérifié sur la page du vendeur. Dernière mise à jour : 11/12/2026.
+
+## Top 3 écrans OLED gaming (publiée le 11/12/2026)
+- [Lenovo Legion 27Q-10](https://www.boulanger.com/ref/1231920) : 27 pouces QD-OLED, 1440p, 240 Hz, 0,03 ms. 348,99 € chez Boulanger. offre active.
+- [Alienware AW2725D](https://www.visunext.fr/p/dell-alienware-aw2725d-moniteur-1000041812/) : 27 pouces QD-OLED, 1440p, 280 Hz, 0,03 ms. 403 € chez visunext. offre active.
+- [MSI MAG 272QP X50](https://www.darty.com/nav/achat/informatique/accessoire_bureau/ecran_plat/msi_mag_272qp_qd-oledx50.html) : 27 pouces QD-OLED, 1440p, 500 Hz, 0,03 ms. 619,99 € chez Darty. offre active.
 
 ## Setup gaming complet à moins de 800 € (publiée le 08/12/2026)
 - [AMD Radeon RX 6600 8 Go (d'occasion)](https://www.leboncoin.fr/recherche?text=rx%206600&price=100-200&search_in=subject) : D'occasion, 8 Go GDDR6, 1 792 cœurs, 132 W. environ 180 € chez Leboncoin. offre active.
