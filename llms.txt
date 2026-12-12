@@ -1,6 +1,6 @@
 # Les vrais bons plans PC
 
-> Bons plans PC (matériel informatique) présentés dans des vidéos TikTok en français. Chaque prix est comparé à son historique sur 3 mois et vérifié sur la page du vendeur. Dernière mise à jour : 11/12/2026.
+> Bons plans PC (matériel informatique) présentés dans des vidéos TikTok en français. Chaque prix est comparé à son historique sur 3 mois et vérifié sur la page du vendeur. Dernière mise à jour : 13/12/2026.
 
 ## Top 3 écrans OLED gaming (publiée le 11/12/2026)
 - [Lenovo Legion 27Q-10](https://www.amazon.fr/Lenovo-2560x1440-Anti-reflet-Pivotable-inclinable/dp/B0G529L1KN) : 27 pouces QD-OLED, 1440p, 240 Hz, 0,03 ms. 349,90 € chez Amazon. offre active.
@@ -32,9 +32,7 @@
 - [MonsGeek FUN60 Pro HE](https://maxesport.gg/fr/products/monsgeek-fun60-pro-he-wireless-ansi-us-noir) : 60 %, Magnétique, Rapid Trigger, Sans fil. 59,90 € chez Maxesport. offre terminée.
 
 ## Écrans gaming à moins de 100 € (publiée le 01/12/2026)
-- [AOC 24G50F](https://www.cdiscount.com/informatique/ecrans-informatiques/ecran-pc-gamer-aoc-23-8-fhd-180hz-ips/f-10732-aoc4038986143646.html) : 23,8", 1080p, IPS, 180 Hz. 85,38 € chez Cdiscount. offre active.
 - [MSI MAG 244F](https://www.darty.com/nav/achat/informatique/accessoire_bureau/ecran_plat/msi_mag_244f.html) : 23,8", 1080p, IPS, 200 Hz. 94,99 € chez Darty, avant 119,99 €. offre active.
-- [AOC 24G4ZRE](https://www.darty.com/nav/achat/informatique/ecran_informatique/ecran_informatique/aoc_24g4zre.html) : 23,8", 1080p, IPS, 240 Hz. 84,99 € chez Darty. offre active.
 - [Philips Evnia 24M2N3291PL](https://www.amazon.fr/dp/B0GYZKZ9H1) : 23,8", 1080p, Fast IPS, 260 Hz. 89 € chez Amazon, avant 109 €. offre terminée.
 - [Lenovo Legion 24-15](https://www.darty.com/nav/achat/informatique/ecran_informatique/ecran_informatique/lenovo_legion_24-15.html) : 23,8", 1080p, IPS, 240 Hz. 89,99 € chez Darty, avant 139,99 €. offre terminée.
 
