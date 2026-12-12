@@ -68,32 +68,26 @@ section.video{margin-top:26px}
 .vhead h2{padding:0 2px;font-size:var(--titre-video);font-weight:700;line-height:1.2;letter-spacing:-.01em;color:#fff}
 .video,.card{scroll-margin-top:60px}
 
-/* ===== Carte d'offre (carte F2) ===== */
-.card{display:flex;flex-direction:column;margin-top:12px;padding:12px;border-radius:20px;text-decoration:none;background:var(--verre);border:var(--verre-bord);-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou);transition:transform .15s var(--ease)}
+/* ===== Carte d'offre (compacte, validée le 12/12) : le bouton est le bas de la carte ===== */
+.card{display:flex;flex-direction:column;margin-top:10px;border-radius:18px;overflow:hidden;text-decoration:none;background:var(--verre);border:var(--verre-bord);-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou);transition:transform .15s var(--ease)}
 .card:active{transform:scale(.98)}
-.card .top{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:start}
-.pic{width:112px;height:112px;padding:8px;border-radius:14px;background:#eef1f6;display:grid;place-items:center;overflow:hidden}
+.card .in{padding:11px}
+.card .top{display:flex;align-items:center;gap:12px}
+.pic{position:relative;flex:none;width:84px;height:84px;padding:5px;border-radius:12px;background:#eef1f6;display:grid;place-items:center;overflow:hidden}
 .pic img{width:100%;height:100%;min-height:0;object-fit:contain}
-.pic{position:relative}
-.badge{position:absolute;left:6px;top:6px;padding:4px 8px;border-radius:7px;background:#0b1020;color:#fff;font-size:11.5px;font-weight:600;line-height:1.2}
+.badge{position:absolute;left:3px;top:3px;padding:2px 5px;border-radius:7px;background:#0b1020;color:#fff;font-size:10px;font-weight:600;line-height:1.2}
 .info{min-width:0}
-.card h3{margin-top:2px;font-size:20px;font-weight:500;line-height:1.2;color:#fff;overflow-wrap:anywhere}
-/* le prix est toujours calé en bas, au niveau du bas de la photo */
-.card .info{display:flex;flex-direction:column;align-self:stretch}
-.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;margin-top:auto;padding-top:14px}
-.price b{font-size:32px;font-weight:400;line-height:1;letter-spacing:-.02em;color:#fff;white-space:nowrap}
-.price b.txt{font-size:24px;line-height:1.15;white-space:normal}
-.price s{font-size:16px;color:var(--txt3)}
-.save{margin-top:6px;font-size:13.5px;color:var(--blue-clair)}
-/* caractéristiques en « touches » sur une seule ligne, qui défilent au doigt */
-.chips{display:flex;gap:5px;margin-top:12px;list-style:none;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
-.chips::-webkit-scrollbar{display:none}
-.chips li{flex:none;padding:5px 8px;border-radius:7px;white-space:nowrap;font-size:13px;font-weight:600;color:#fff;background:linear-gradient(180deg,#ffffff24,#ffffff12);box-shadow:inset 0 1px 0 #ffffff26,0 1px 0 #00000066}
-.chips li:last-child{margin-right:24px}
-.card .note{margin-top:12px;padding:10px 12px;border-radius:12px;background:#ffffff0d;font-size:13px;line-height:1.45;color:#aeb7ca}
-/* le bouton reste en bas de la carte ; la flèche reste collée au dernier mot (espace insécable dans build.py) */
-.go{display:flex;align-items:center;justify-content:center;margin-top:auto;min-height:46px;padding:8px 14px;border-radius:14px;background:var(--bouton);box-shadow:inset 0 1px 0 #ffffff40;font-weight:500;font-size:15px;color:#fff;text-align:center;text-wrap:balance}
-.card>:nth-last-child(2){margin-bottom:12px}
+.card h3{font-size:16.5px;font-weight:500;line-height:1.22;color:#fff;overflow-wrap:anywhere}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;margin-top:7px}
+.price b{font-size:26px;font-weight:500;line-height:1;letter-spacing:-.02em;color:#fff;white-space:nowrap}
+.price b.txt{font-size:19px;line-height:1.15;white-space:normal}
+.price s{font-size:14px;color:var(--txt3)}
+/* caractéristiques en « touches », toutes visibles */
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px;list-style:none}
+.chips li{padding:4px 6px;border-radius:7px;white-space:nowrap;font-size:12px;font-weight:600;color:#fff;background:linear-gradient(180deg,#ffffff24,#ffffff12);box-shadow:inset 0 1px 0 #ffffff26,0 1px 0 #00000066}
+/* info en plus : petit cadre, plus discret que les touches */
+.card .note{margin-top:7px;padding:5px 8px;border-radius:8px;background:#ffffff0a;border:1px solid #ffffff14;font-size:12.5px;line-height:1.38;color:#aeb7ca}
+.go{display:flex;align-items:center;justify-content:center;margin-top:auto;min-height:40px;padding:8px 14px;background:var(--bouton);box-shadow:inset 0 1px 0 #ffffff40;font-weight:600;font-size:14.5px;color:#fff;text-align:center;text-wrap:balance}
 
 /* ===== Alerte prix (sous les produits) et page vide ===== */
 .alerte,.vide{margin-top:18px;padding:16px 18px;border-radius:18px;background:var(--verre);border:var(--verre-bord);-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou);font-size:15px;color:#dfe5f0}
@@ -176,15 +170,15 @@ footer .soc{gap:22px;margin-top:18px}footer .soc a{width:46px;height:46px}footer
   /* offres sur 2 colonnes, cartes de même hauteur sur une ligne */
   section.video{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch;margin-top:44px}
   section.video>*:not(.card){grid-column:1/-1}
-  .card{margin-top:0;padding:16px}
-  .card .top{grid-template-columns:150px 1fr;gap:20px}
-  .pic{width:150px;height:150px;border-radius:16px}
+  .card{margin-top:0;border-radius:20px}
+  .card .in{padding:16px}
+  .card .top{gap:20px}
+  .pic{width:150px;height:150px;padding:8px;border-radius:16px}
   .badge{left:8px;top:8px;padding:5px 10px;font-size:13px}
   .card h3{font-size:24px}
-  .price b{font-size:40px}.price s{font-size:19px}.save{font-size:15px}
+  .price{margin-top:14px}.price b{font-size:40px}.price b.txt{font-size:28px}.price s{font-size:19px}
   .chips{gap:7px;margin-top:16px}.chips li{padding:7px 11px;border-radius:8px;font-size:15px}
-  .card .note{font-size:14.5px}
-  .card>:nth-last-child(2){margin-bottom:16px}
+  .card .note{margin-top:12px;padding:8px 12px;font-size:14.5px}
   .go{min-height:52px;font-size:17px}
   .alerte{font-size:16px}
   .methode{padding:40px 44px 36px}
