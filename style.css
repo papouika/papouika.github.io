@@ -214,3 +214,10 @@ body.bloque{overflow:hidden}
   .steps h3{font-size:20px}.steps p,.bloc details p{font-size:17px}.bloc summary{font-size:18px}
   .liens{font-size:16px}.legal{font-size:14.5px}
 }
+
+/* ===== Menu burger aéré : chevrons sur PC et Périphériques seulement, un trait entre les groupes (14/12) ===== */
+.tiroir a,.tiroir .titre{border-bottom:0}
+.tiroir a:not(.titre){padding-left:14px;color:#b8c0d2}
+.tiroir .titre{margin-top:26px;padding:22px 0 8px;border-top:1px solid #ffffff24}
+.tiroir .fermer+.titre{margin-top:0;border-top:0}
+.tiroir p.titre{border-top:1px solid #ffffff24}
