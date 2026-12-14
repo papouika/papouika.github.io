@@ -1,43 +1,38 @@
-// Offres qui se terminent entre deux mises à jour : on les retire de la liste
-// et on les montre dans « Bons plans terminés » dès leur date de fin.
 (function () {
   "use strict";
-  // on arrive toujours en haut de la page, même après un rechargement
-  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  var $ = function (s) { return document.querySelectorAll(s); };
   var today = new Date().toISOString().slice(0, 10);
-  var moved = 0;
-  document.querySelectorAll(".card[data-fin]").forEach(function (c) {
-    if (c.dataset.fin && c.dataset.fin < today) { c.remove(); }
-  });
-  document.querySelectorAll(".archives li[data-from]").forEach(function (li) {
-    if (li.dataset.from < today) { li.hidden = false; moved++; }
-  });
-  var n = document.querySelector(".archives .n");
-  if (n && moved) n.textContent = String(parseInt(n.textContent, 10) + moved);
-  document.querySelectorAll("section.video").forEach(function (s) {
-    if (!s.querySelector(".card")) s.remove();
-  });
+  // offres arrivées à leur date de fin entre deux mises à jour
+  $(".r[data-fin]").forEach(function (c) { if (c.dataset.fin && c.dataset.fin < today) c.remove(); });
 
-  // Menu des catégories (visible à partir de 2 catégories).
-  var nav = document.querySelector("nav.cats");
-  if (!nav) return;
-  nav.addEventListener("click", function (e) {
-    var b = e.target.closest("button");
-    if (!b) return;
-    nav.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-    var c = b.dataset.cat;
-    document.querySelectorAll(".card").forEach(function (el) { el.hidden = c !== "*" && el.dataset.cat !== c; });
-    document.querySelectorAll("section.video").forEach(function (s) {
-      s.hidden = !Array.prototype.some.call(s.querySelectorAll(".card"), function (el) { return !el.hidden; });
+  // menu burger
+  var burger = document.querySelector(".burger"), menu = document.getElementById("menu"), voile = document.querySelector(".voile");
+  function ouvrir(oui) {
+    menu.hidden = voile.hidden = !oui;
+    burger.setAttribute("aria-expanded", String(oui));
+    document.body.classList.toggle("bloque", oui);
+  }
+  burger.addEventListener("click", function () { ouvrir(true); });
+  voile.addEventListener("click", function () { ouvrir(false); });
+  menu.addEventListener("click", function (e) { if (e.target.closest("a,button")) ouvrir(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") ouvrir(false); });
+
+  // filtres par catégorie (aussi par l'adresse : peripheriques.html#souris)
+  function filtrer(c) {
+    if (c !== "*" && !document.querySelector('.groupe[data-cat="' + c + '"]')) c = "*";
+    $(".filtres button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.cat === c)); });
+    $(".groupe").forEach(function (s) { s.hidden = c !== "*" && s.dataset.cat !== c; });
+  }
+  $(".filtres button").forEach(function (b) { b.addEventListener("click", function () { filtrer(b.dataset.cat); }); });
+  function parAdresse() { filtrer(location.hash.slice(1) || "*"); }
+  window.addEventListener("hashchange", parAdresse);
+  parAdresse();
+
+  // choix du budget
+  $(".budgets button[data-budget]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      $(".budgets button[data-budget]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      $(".config").forEach(function (s) { s.hidden = s.dataset.budget !== b.dataset.budget; });
     });
-    // mobile : la catégorie choisie se centre dans le menu (plus de bouton coupé) et la liste remonte sous le menu
-    nav.scrollLeft = b.offsetLeft - (nav.clientWidth - b.offsetWidth) / 2;
-    var first = document.querySelector("section.video:not([hidden])");
-    // « Tout » ramène tout en haut ; une catégorie montre sa première offre
-    if (c === "*") { window.scrollTo({ top: 0, behavior: "smooth" }); }
-    else if (first) {
-      var y = first.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 8;
-      if (window.scrollY > y) window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
-    }
   });
 })();
