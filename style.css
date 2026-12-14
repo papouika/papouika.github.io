@@ -70,6 +70,7 @@ main{padding:0 14px 40px}
 .filtres button[aria-pressed=true]{background:#fff;border-color:#fff;color:#070b18;font-weight:600}
 .groupe,.config{scroll-margin-top:12px}
 .groupe h2{margin:22px 2px 2px;font-size:19px;font-weight:700;color:#fff}
+.format{margin:14px 2px 0;font-size:15px;font-weight:600;color:var(--blue-clair)}
 .budgets{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:12px}
 .budgets button{padding:9px 4px;border-radius:13px;border:1px solid #ffffff26;background:none;font:700 15px Inter,sans-serif;color:#fff;cursor:pointer}
 .budgets button:disabled{cursor:default}
@@ -171,6 +172,7 @@ footer .soc{gap:22px;margin-top:18px}footer .soc a{width:46px;height:46px}footer
   .budgets{grid-template-columns:repeat(4,190px);gap:12px;margin-top:18px}
   .budgets button{font-size:20px;padding:14px}.budgets small{font-size:12px}
   .groupe h2{margin:34px 2px 14px;font-size:24px}
+  .format{margin:22px 2px 12px;font-size:19px}
   .config h2{margin:30px 2px 16px;padding-top:26px;font-size:26px}
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .r{display:flex;flex-direction:column;margin:0;padding:12px;gap:14px;border-radius:20px}
