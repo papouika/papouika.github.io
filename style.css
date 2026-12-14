@@ -95,7 +95,7 @@ main{padding:0 14px 40px}
 .shop .chev{flex:none;width:9px;height:15px}
 
 .vide{margin-top:18px;padding:16px 18px;border-radius:18px;background:var(--verre);border:var(--verre-bord);text-align:center;font-weight:500}
-.maj{margin:24px 2px 0;font-size:13px;line-height:1.5;color:var(--txt3)}
+.maj{margin:24px 0 0;padding:16px 18px;border-radius:18px;background:linear-gradient(180deg,#ffffff1f,#ffffff0a 60%,#ffffff06),#0a123059;border:var(--verre-bord);-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou);box-shadow:inset 0 1px 0 #ffffff1f;font-size:16px;line-height:1.5;text-align:center;color:#e6eaf3}
 
 .soc{display:flex;justify-content:center;gap:12px}
 .soc a{display:grid;place-items:center;color:#fff}
@@ -193,3 +193,24 @@ footer .soc{gap:22px;margin-top:18px}footer .soc a{width:46px;height:46px}footer
 }
 body.bloque{overflow:hidden}
 @media (min-width:900px) and (max-width:1099px){.tete{grid-template-columns:auto 1fr;margin-left:16px;margin-right:16px}.tete .logo{font-size:24px}.haut{justify-self:end}.haut a{padding:10px 13px;font-size:16px}.aide{display:none}.bt b{font-size:23px}.shop{font-size:17px}}
+
+/* ===== Téléphone : tout plus grand (retour du 14/12). Le PC ne change pas. ===== */
+@media (max-width:899px){
+  .tete{height:64px}.tete .logo{font-size:27px}
+  .titre-page{font-size:29px;line-height:1.15}
+  .filtres button{font-size:16.5px;padding:10px 17px}
+  .groupe h2,.config h2{font-size:24px}.format{font-size:19px}
+  .budgets button{font-size:18px;padding:12px 2px}.budgets small{font-size:13px}
+  .r{grid-template-columns:96px minmax(0,1fr);gap:11px;padding:11px;margin-top:11px;border-radius:18px}
+  .ph{width:96px;height:100%;min-height:104px}.ph img{position:absolute;inset:0}.ph em{font-size:12px}
+  .mid{gap:8px}
+  .r h3{font-size:18px;white-space:normal}
+  .r li{font-size:14px;padding:3px 7px;border-radius:6px}
+  .bt{flex-wrap:wrap;row-gap:4px}.bt b{font-size:24px}.shop{font-size:18px;gap:7px;margin-left:auto}.shop .chev{width:10px;height:16px}
+  .barre{padding:6px 4px}.barre a{font-size:12px}.barre svg{width:24px;height:24px}
+  main{padding-bottom:60px}
+  .tiroir a{font-size:17.5px;padding:12px 0}.tiroir .titre{font-size:21px}
+  .vide{font-size:17px}
+  .steps h3{font-size:20px}.steps p,.bloc details p{font-size:17px}.bloc summary{font-size:18px}
+  .liens{font-size:16px}.legal{font-size:14.5px}
+}
