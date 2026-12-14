@@ -221,3 +221,7 @@ body.bloque{overflow:hidden}
 .tiroir .titre{margin-top:26px;padding:22px 0 8px;border-top:1px solid #ffffff24}
 .tiroir .fermer+.titre{margin-top:0;border-top:0}
 .tiroir p.titre{border-top:1px solid #ffffff24}
+
+/* Avertissement occasion sous le titre d'une config (même verre que le bloc des mentions) */
+.avis{margin:12px 0 14px;padding:16px 18px;border-radius:18px;background:linear-gradient(180deg,#ffffff1f,#ffffff0a 60%,#ffffff06),#0a123059;border:var(--verre-bord);-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou);box-shadow:inset 0 1px 0 #ffffff1f;font-size:16px;line-height:1.55;color:#e6eaf3}
+@media (min-width:900px){.avis{margin:0 0 20px;padding:18px 24px;font-size:17px}}
