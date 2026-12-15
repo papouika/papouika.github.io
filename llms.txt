@@ -2,6 +2,16 @@
 
 > Bons plans PC (matériel informatique) présentés dans des vidéos TikTok en français. Chaque prix est comparé à son historique sur 3 mois et vérifié sur la page du vendeur. Dernière mise à jour : 13/12/2026.
 
+## PC gamer à 1000 € (publiée le 15/12/2026)
+- [Inno3D RTX 5060 Twin X2](https://www.alternate.fr/Inno3D/GeForce-RTX-5060-TWIN-X2-V2-8GB-Carte-graphique/html/product/100226282) : 8 Go GDDR7, 1080p, DLSS 4, 2 ventilateurs. 509 € chez Alternate. offre active.
+- [AMD Ryzen 5 5600](https://fr.aliexpress.com/item/1005012297111635.html) : 6 cœurs / 12 threads, 4,4 GHz, Socket AM4, 65 W. 118,84 € chez AliExpress. offre active.
+- [Thermalright Assassin X 120](https://www.materiel.net/produit/202605220025.html) : Ventirad, 120 mm, ARGB, Socket AM4. 19,75 € chez Materiel.net. offre active.
+- [Asus Prime A520M-K](https://www.alternate.fr/ASUS/PRIME-A520M-K-carte-m%C3%A8re-socket-AM4/html/product/1663754) : Socket AM4, Micro-ATX, DDR4, M.2 NVMe. 68,90 € chez Alternate. offre active.
+- [Team Group Vulcan Z 16 Go](https://www.alternate.fr/Team-Group/16-Go-DDR4-3200-2x-8-Go-m%C3%A9moire-vive/html/product/1780731) : 2 x 8 Go, DDR4, 3200 MHz, CL16. 119 € chez Alternate. offre active.
+- [Lexar NM610PRO 500 Go](https://ledenicheur.fr/product.php?p=12464062) : 500 Go, NVMe PCIe 3.0, 3300 Mo/s, M.2 2280. 69,99 € chez Amazon (via leDénicheur). offre active.
+- [DeepCool PL650D](https://www.alternate.fr/Deepcool/PL650D-alimentation-650-watt/html/product/100093486) : 650 W, ATX, Câble 12V-2x6, 2 prises PCIe. 51,90 € chez Alternate. offre active.
+- [MSI MAG Forge M100A](https://www.cybertek.fr/msi-mag-forge-m100a-noir-138492) : Micro-ATX, 4 ventilateurs RGB, Verre trempé, Ventirad 160 mm max. 44,29 € chez Cybertek. offre active.
+
 ## Top 3 écrans OLED gaming (publiée le 11/12/2026)
 - [Lenovo Legion 27Q-10](https://www.amazon.fr/Lenovo-2560x1440-Anti-reflet-Pivotable-inclinable/dp/B0G529L1KN) : 27 pouces QD-OLED, 1440p, 240 Hz, 0,03 ms. 349,90 € chez Amazon. offre active.
 - [Alienware AW2725D](https://www.visunext.fr/p/dell-alienware-aw2725d-moniteur-1000041812/) : 27 pouces QD-OLED, 1440p, 280 Hz, 0,03 ms. 412,99 € chez visunext. offre active.
